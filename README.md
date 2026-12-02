@@ -20,8 +20,8 @@ To write a program to implement the the Logistic Regression Using Gradient Desce
 ```
 /*
 Program to implement the the Logistic Regression Using Gradient Descent.
-Developed by: AMARNATH S
-RegisterNumber: 212224250001
+Developed by: Akbar I
+RegisterNumber: 212224230014
 */
 ``
 import pandas as pd
